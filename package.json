@@ -1,0 +1,16 @@
+{
+  "name": "tncclub",
+  "version": "1.0.0",
+  "description": "Transportation Network Club at Burnaby North Secondary",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AaronS6/tncclub.git"
+  },
+  "author": "",
+  "license": "ISC"
+}
